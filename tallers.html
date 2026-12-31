@@ -1,130 +1,80 @@
+<!DOCTYPE html>
 <html lang="ca">
-  <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <title>Pepo.cat</title>
-    <link rel="shortcut icon" type="image/x-icon" href="https://pepo.cat/img/favico.ico" />
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
-    <link href="styles.css" rel="stylesheet">
-
-    <style>
-
-  table.horari {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 15px;
-  }
-  table.horari th, table.horari td {
-    border: 1px solid #ccc;
-    padding: 8px;
-    text-align: left;
-  }
-  table.horari th {
-    background: #f2f2f2;
-    font-weight: bold;
-  }
-  table.horari tr:nth-child(even) {
-    background: #fafafa;
-  }
-
-      body {
-        background-color: #fff9ec;
-        background-size: cover;
-      }
-    </style>
-  </head>
-  <body id="content">
-    <header id="header">
-      <img id="header-logo" src="https://pepo.cat/img/tallers.png" />
-      <ul id="menu">
-        <li><a href="index.html">inici</a></li>
-        <li><a href="teràpies.html">teràpies</a></li>
-        <li><a href="classes.html">classes</a></li>
-        <li><a href="tallers.html">tallers</a></li>
-        <li><a href="oracle.html">oracle</a></li>
-      </ul>
-      <p id="subtitle">agenda tallers</p>
-    </header>
-
-    <main id="main">
-      <div id="gira">
-      </div>
-      <div id="terapies_terapies">
-    <main id="main">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Pepo.cat · Tallers i horaris 2027</title>
+  <link rel="shortcut icon" type="image/x-icon" href="https://pepo.cat/img/favico.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+  <style>
+    body { background-color: #fff9ec; background-size: cover; }
+    .horari-scroll { width: 100%; overflow-x: auto; }
+    table.horari { width: 100%; border-collapse: collapse; margin-top: 15px; }
+    table.horari th, table.horari td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    table.horari th { background: #f2f2f2; font-weight: bold; }
+    table.horari tr:nth-child(even) { background: #fafafa; }
+    @media (max-width: 600px) {
+      table.horari th, table.horari td { padding: 6px; font-size: 0.85em; overflow-wrap: anywhere; }
+    }
+  </style>
+</head>
+<body id="content">
+  <header id="header">
+    <img id="header-logo" src="https://pepo.cat/img/tallers.png" alt="Tallers">
+    <ul id="menu">
+      <li><a href="index.html">inici</a></li>
+      <li><a href="teràpies.html">teràpies</a></li>
+      <li><a href="classes.html">classes</a></li>
+      <li><a href="tallers.html" aria-current="page">tallers</a></li>
+      <li><a href="oracle.html">oracle</a></li>
+    </ul>
+    <p id="subtitle">agenda tallers</p>
+  </header>
+  <main id="main">
+    <div id="gira"></div>
+    <div id="terapies_terapies">
       <div id="text-center">
-<p>Faig tallers de <i>shiatsu contact</i> i obro espais per fomentar diferents dinàmiques de contacte. M’agrada explorar altres tècniques de moviment i, a més d’assistir a cursos de dansa creativa, forró i fusió, també he impartit tallers de dansa creativa.
-<br><br>
-Aquí et deixo els horaris de les classes regulars perquè puguis consultar amb facilitat quin dia, hora i lloc s'ajusta millor a tu. Si tens qualsevol dubte o vols reservar plaça, em pots escriure a través del formulari.
-<div id="text-center">
-<p><h2>Horari Classes regulars
-<br><br>
-
-
-  <!-- HORARI SETMANAL DE CLASSES -->
-  <section id="horari-setmanal" aria-labelledby="horari-title">
-    <table class="horari">
-      <thead>
-        <tr>
-          <th>Dia</th>
-          <th>Disciplina</th>
-          <th>Hora</th>
-          <th>Lloc</th>
-        </tr>
-      </thead>
-      <tbody>
-        <!-- Dilluns -->
-        <tr><td>Dilluns</td><td>Ioga</td><td>18:00</td><td>Palau de Plegamans</td></tr>
-        <tr><td>Dilluns</td><td>Ioga</td><td>19:00</td><td>Palau de Plegamans</td></tr>
-
-        <!-- Dimarts -->
-        <tr><td>Dimarts</td><td>Qi Gong / Tai-txi</td><td>17:30</td><td>Montmeló (La Torreta)</td></tr>
-        <tr><td>Dimarts</td><td>Pilates</td><td>10:30</td><td>Cardedeu (Kalfit)</td></tr>
-        <tr><td>Dimarts</td><td>Pilates</td><td>19:30</td><td>Cardedeu (Kalfit)</td></tr>
-
-        <!-- Dimecres -->
-        <tr><td>Dimecres</td><td>Qi Gong / Tai-txi</td><td>10:30</td><td>Mollet (MindfullMollet)</td></tr>
-        <tr><td>Dimecres</td><td>Ioga</td><td>18:00</td><td>Palau de Plegamans</td></tr>
-        <tr><td>Dimecres</td><td>Ioga</td><td>19:00</td><td>Palau de Plegamans</td></tr>
-
-        <!-- Dijous -->
-        <tr><td>Dijous</td><td>Qi Gong / Tai-txi</td><td>17:30</td><td>Mollet (MindfullMollet)</td></tr>
-        <tr><td>Dijous</td><td>Pilates</td><td>10:30</td><td>Cardedeu (Kalfit)</td></tr>
-        <tr><td>Dijous</td><td>Pilates</td><td>19:30</td><td>Cardedeu (Kalfit)</td></tr>
-      </tbody>
-    </table>
-
-  </section>
-
-  <br><br>
-
-  <!-- FORMULARI (ARA VA DESPRÉS DEL HORARI) -->
-  <div id="contact-form">
-    <div id="h2"><h2>Formulari</h2></div>
-
-    <form action="https://formspree.io/f/mjkyawaa" method="POST">
-      <label for="nombre">Nom:</label>
-      <input type="text" id="nombre" name="nombre" required placeholder="El teu nom">
-
-      <label for="email1">Email:</label>
-      <input type="text" id="email1" name="email1" required placeholder="El teu correu electrònic">
-
-      <label for="missatge">Missatge:</label>
-      <textarea id="missatge" name="missatge" rows="4" required placeholder="Escriu el teu missatge aquí"></textarea>
-
-      <br><br>
-      <button type="submit">Enviar</button>
-    </form>
-  </div>
-
-</p>
+        <p>Faig tallers de <i>shiatsu contact</i> i obro espais per fomentar diferents dinàmiques de contacte. M’agrada explorar altres tècniques de moviment i, a més d’assistir a cursos de dansa creativa, forró i fusió, també he impartit tallers de dansa creativa.</p>
+        <p>Aquí et deixo els horaris de les classes regulars perquè puguis consultar amb facilitat quin dia, hora i lloc s’ajusta millor a tu. Si tens qualsevol dubte o vols reservar plaça, em pots escriure a través del formulari.</p>
+        <section id="horari-setmanal" aria-labelledby="horari-title">
+          <h2 id="horari-title">Horari de classes regulars 2027</h2>
+          <div class="horari-scroll">
+            <table class="horari">
+              <thead><tr><th scope="col">Dia</th><th scope="col">Disciplina</th><th scope="col">Hora</th><th scope="col">Lloc</th></tr></thead>
+              <tbody>
+                <tr><td>Dimarts</td><td>Pilates</td><td>10:30</td><td>Cardedeu (Kalfit)</td></tr>
+                <tr><td>Dimarts</td><td>Tai-txí</td><td>17:00</td><td>Montmeló (La Torreta)</td></tr>
+                <tr><td>Dimarts</td><td>Tai-txí</td><td>18:00</td><td>Montmeló (La Torreta)</td></tr>
+                <tr><td>Dimarts</td><td>Pilates</td><td>19:30</td><td>Cardedeu (Kalfit)</td></tr>
+                <tr><td>Dimecres</td><td>Ioga</td><td>10:30</td><td>Cardedeu (Kalfit)</td></tr>
+                <tr><td>Dimecres</td><td>Ioga</td><td>20:30</td><td>Cardedeu (Kalfit)</td></tr>
+                <tr><td>Dijous</td><td>Pilates</td><td>10:30</td><td>Cardedeu (Kalfit)</td></tr>
+                <tr><td>Dijous</td><td>Tai-txí</td><td>16:30</td><td>Mollet (Mindful Mollet)</td></tr>
+                <tr><td>Dijous</td><td>Tai-txí</td><td>18:00</td><td>Montmeló (La Torreta)</td></tr>
+                <tr><td>Dijous</td><td>Pilates</td><td>19:30</td><td>Cardedeu (Kalfit)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <br><br>
+        <div id="contact-form">
+          <div id="h2"><h2>Formulari</h2></div>
+          <form action="https://formspree.io/f/mjkyawaa" method="POST">
+            <label for="nombre">Nom:</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="El teu nom">
+            <label for="email1">Email:</label>
+            <input type="email" id="email1" name="email1" required placeholder="El teu correu electrònic">
+            <label for="missatge">Missatge:</label>
+            <textarea id="missatge" name="missatge" rows="4" required placeholder="Escriu el teu missatge aquí"></textarea>
+            <br><br>
+            <button type="submit">Enviar</button>
+          </form>
+        </div>
       </div>
       <br>
-      </div>
-      <div class="fullscreen-bg">
-        <video loop muted autoplay poster="https://pepo.cat/img/.jpg" class="fullscreen-bg__video">
-          <source src="" type="video/mp4">
-        </video>
-      </div>
-    </main>
-  </body>
+    </div>
+  </main>
+</body>
 </html>
